@@ -1,0 +1,35 @@
+{
+  "simulator": "Python grid/kinematic simulator; not PX4 or ArduPilot SITL",
+  "area_m": 500.0,
+  "area_m2": 250000.0,
+  "grid_rows": 50,
+  "grid_columns": 50,
+  "cell_size_m": 10.0,
+  "total_cells": 2500,
+  "speed_mps": 5.0,
+  "failed_drone": 2,
+  "failure_fraction": 0.4,
+  "coverage_at_failure_pct": 41.6,
+  "final_coverage_pct": 100.0,
+  "single_drone_time_s": 4998.0,
+  "four_drone_time_no_failure_s": 1298.0,
+  "four_drone_time_with_failure_s": 1854.947376140529,
+  "recovery_time_after_failure_s": 1335.747376140529,
+  "speedup_no_failure": 3.8505392912172574,
+  "speedup_with_failure": 2.6944160596075886,
+  "surviving_drones": [
+    1,
+    3,
+    4
+  ],
+  "reassignment_completed": true,
+  "coverage_requirement_met": true,
+  "assumptions": [
+    "Flat 2D area; terrain, wind, obstacles and battery are not modelled.",
+    "Each cell represents a 10 m by 10 m coverage swath.",
+    "Drones travel at constant ground speed.",
+    "Failure is injected at a deterministic mission fraction.",
+    "All uncovered cells are repartitioned among the surviving drones.",
+    "This validates allocation and reassignment logic, not real flight safety."
+  ]
+}

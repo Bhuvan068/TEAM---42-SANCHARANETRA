@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <actor name="r1_survivor_test_001">
+    <pose>18 18 1 0 0 0</pose>
+
+    <skin>
+      <filename>/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/PX4-Autopilot/Tools/simulation/gz/models/r1_survivor/meshes/walk.dae</filename>
+      <scale>1.0</scale>
+    </skin>
+
+    <animation name="stand">
+      <filename>/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/PX4-Autopilot/Tools/simulation/gz/models/r1_survivor/meshes/stand.dae</filename>
+      <scale>1.0</scale>
+      <interpolate_x>false</interpolate_x>
+    </animation>
+
+    <script>
+      <loop>true</loop>
+      <delay_start>0</delay_start>
+      <auto_start>true</auto_start>
+      <trajectory id="0" type="stand">
+        <waypoint>
+          <time>0</time>
+          <pose>18 18 1 0 0 0</pose>
+        </waypoint>
+        <waypoint>
+          <time>60</time>
+          <pose>18 18 1 0 0 0</pose>
+        </waypoint>
+      </trajectory>
+    </script>
+  </actor>
+</sdf>

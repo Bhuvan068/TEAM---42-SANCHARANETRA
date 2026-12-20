@@ -1,0 +1,40 @@
+{
+  "scenario": "R1_four_drone_manual_failure_return_home",
+  "simulation_type": "kinematic Gazebo pose-vector simulation",
+  "logical_area_m": [
+    500,
+    500
+  ],
+  "gazebo_display_area_m": [
+    50,
+    50
+  ],
+  "grid": [
+    50,
+    50
+  ],
+  "cell_size_logical_m": 10,
+  "altitude_gazebo_m": 5.0,
+  "total_cells": 2500,
+  "completed_cells": 2500,
+  "coverage_percent": 100.0,
+  "failed_vehicles": [
+    "uav_1"
+  ],
+  "reassigned_cells": 520,
+  "vehicle_cell_counts": {
+    "uav_0": 799,
+    "uav_1": 105,
+    "uav_2": 798,
+    "uav_3": 798
+  },
+  "search_wall_seconds": 868.265923635001,
+  "search_plus_return_wall_seconds": 868.6773038700012,
+  "return_home": {
+    "uav_0": true,
+    "uav_1": false,
+    "uav_2": true,
+    "uav_3": true
+  },
+  "all_search_cells_completed": true
+}

@@ -1,0 +1,124 @@
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+.venvs/
+env/
+
+# ==========================================
+# ROS 2 / COLCON
+# ==========================================
+build/
+install/
+log/
+.colcon/
+
+# ==========================================
+# PX4 UPSTREAM SOURCE
+# Keep custom PX4 assets in px4_custom/
+# ==========================================
+/PX4-Autopilot/
+
+# ==========================================
+# NODE / REACT
+# ==========================================
+node_modules/
+dist/
+coverage/
+.npm/
+.yarn/
+
+# ==========================================
+# SECRETS AND ENVIRONMENT FILES
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+*.token
+
+# ==========================================
+# GENERATED LOGS AND DATA
+# ==========================================
+*.log
+*.tmp
+*.ulg
+*.bag
+*.db3
+*.mcap
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# MODEL WEIGHTS
+# Large model files must be distributed separately
+# ==========================================
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# ==========================================
+# TEMPORARY / BACKUP FILES
+# ==========================================
+*.bak
+*.backup
+*.backup_*
+*.before_*
+*.pre_*
+*.save
+*.swp
+*~
+
+# ==========================================
+# IDE
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# LOCAL LOG DIRECTORIES
+# ==========================================
+logs/
+
+# ==========================================
+# NESTED GIT REPOSITORIES
+# ==========================================
+**/.git/
+
+# ==========================================
+# EXTERNAL DEPENDENCY — LICENSING UNCONFIRMED
+# Keep local checkout on developer machine.
+# ==========================================
+/ros2_ws/src/object_detection/
+
+# Python caches anywhere in the project
+**/__pycache__/
+
+# Root-level Python backup copies
+*_backup.py
+
+# Recorded flight data (ROS bags and metadata)
+flight_logs/
+
+# Gazebo model backup files
+*.camera_2hz_backup

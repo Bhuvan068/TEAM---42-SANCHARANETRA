@@ -1,0 +1,56 @@
+{
+  "project": "R1 Swarm Search Simulation",
+  "area_m": [
+    500,
+    500
+  ],
+  "cell_size_m": [
+    10,
+    10
+  ],
+  "total_cells": 2500,
+  "service_time_per_cell_seconds": 2.0,
+  "results": [
+    {
+      "scenario": "one_drone_baseline",
+      "drones": 1,
+      "covered_cells": 2500,
+      "total_cells": 2500,
+      "coverage_percent": 100.0,
+      "coverage_time_seconds": 5000.0,
+      "events": [
+        "One drone searched all 2500 cells."
+      ]
+    },
+    {
+      "scenario": "four_drone_normal",
+      "drones": 4,
+      "covered_cells": 2500,
+      "total_cells": 2500,
+      "coverage_percent": 100.0,
+      "coverage_time_seconds": 1250.0,
+      "events": [
+        "Four drones searched four independent 250m x 250m sectors."
+      ]
+    },
+    {
+      "scenario": "four_drone_one_failure",
+      "drones": 4,
+      "covered_cells": 2500,
+      "total_cells": 2500,
+      "coverage_percent": 100.0,
+      "coverage_time_seconds": 1522.0,
+      "events": [
+        "Mission started with UAV0, UAV1, UAV2, UAV3.",
+        "UAV0 failed after 218/625 assigned cells.",
+        "Failure time: 436.00 seconds.",
+        "407 unvisited UAV0 cells released.",
+        "Reassignment: UAV1 received 136 cells, UAV2 received 136 cells, UAV3 received 135 cells"
+      ]
+    }
+  ],
+  "speedup_one_vs_four": 4.0,
+  "speedup_one_vs_four_with_failure": 3.29,
+  "assertions": "PASS",
+  "simulation_type": "Deterministic Python coverage simulator; not PX4 flight simulation."
+}

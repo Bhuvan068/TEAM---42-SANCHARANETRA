@@ -1,0 +1,24 @@
+{
+  "cell_progress": {},
+  "coverage_statistics": {
+    "accepted_cell_reports": 0,
+    "coverage_updates_received": 0,
+    "rejected_cell_reports": 0
+  },
+  "grid_configuration": {
+    "area_size_m": 500.0,
+    "cell_size_m": 10.0,
+    "grid_size": 50,
+    "sector_size_m": 250.0,
+    "vehicle_count": 4
+  },
+  "saved_at_unix": 1797750807.1098988,
+  "schema_version": 2,
+  "sector_reassignment_counts": {
+    "S0": 1,
+    "S1": 3,
+    "S2": 0,
+    "S3": 0
+  },
+  "visited_cell_ids": []
+}

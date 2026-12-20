@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <actor name="real_person_uav_3">
+    <pose>13 8 0 0 0 0</pose>
+
+    <skin>
+      <filename>/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/models/swarm_human/walk2.dae</filename>
+      <scale>1.0</scale>
+    </skin>
+
+    <animation name="standing">
+      <filename>/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/models/swarm_human/standing.dae</filename>
+      <scale>1.0</scale>
+      <interpolate_x>false</interpolate_x>
+    </animation>
+
+    <script>
+      <loop>true</loop>
+      <auto_start>true</auto_start>
+      <trajectory id="0" type="standing">
+        <waypoint>
+          <time>0</time>
+          <pose>0 0 0 0 0 0</pose>
+        </waypoint>
+        <waypoint>
+          <time>1000</time>
+          <pose>0 0 0 0 0 0</pose>
+        </waypoint>
+      </trajectory>
+    </script>
+  </actor>
+</sdf>

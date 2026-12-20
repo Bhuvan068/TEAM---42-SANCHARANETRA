@@ -1,0 +1,2060 @@
+========== 1. PACKAGE FILES ==========
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/camera_node.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/camera_node.py.backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__init__.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/lidar_node.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/lidar_node.py.backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/lidar_node.py.pre_lint_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_node.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_node.py.backup_20261214_134302
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_node.py.bak
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_node.py.pre_lint_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_node.py.stage1_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_state_machine.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_state_machine.py.backup_20261214_134302
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_state_machine.py.backup_20261214_134650
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_state_machine.py.bak
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/navigation_state_machine.py.stage1_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/person_detector_node.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/person_detector_node.py.backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.backup_20261214_132646
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.backup_20261214_134302
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.before_ack
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.before_altitude_cap
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.before_reset_fix
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.before_takeoff
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.pre_lint_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.pre_safety_patch
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/px4_offboard_controller.py.stage1_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/camera_node.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/__init__.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/lidar_node.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/navigation_node.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/navigation_state_machine.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/person_detector_node.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/px4_offboard_controller.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/scan_processor_node.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/sensor_monitor.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/swarm_area_coordinator.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/swarm_demo_simulator.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/swarm_lidar_assessment_node.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/swarm_search_planner.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/__pycache__/swarm_telemetry_monitor.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/scan_processor_node.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/sensor_monitor.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.backup_20261218_192040
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.bak_20261218_193342
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.pre_lint_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.pre_persistence_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.pre_stage245_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.stage3_5_preintegration_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_area_coordinator.py.stage3_preplanner_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_demo_simulator.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_demo_simulator.py.pre_topic_fix
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_lidar_assessment_node.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_search_planner.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_search_planner.py.stage3_sparse_rows_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/swarm_telemetry_monitor.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/drone_perception/yolo_person_detector.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/launch/lidar_bridges.launch.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/launch/lidar_bridges.launch.py.backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/launch/lidar_bridges.launch.py.backup_3d
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/launch/__pycache__/lidar_bridges.launch.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/launch/sensors.launch.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/launch/sensors.launch.py.pre_lint_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/package.xml
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/.pytest_cache/CACHEDIR.TAG
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/.pytest_cache/.gitignore
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/.pytest_cache/README.md
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/resource/drone_perception
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/setup.cfg
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/setup.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/setup.py.backup_coordinator_20261218_191431
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/setup.py.backup_step2_20261218_190813
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/setup.py.pre_lint_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/__pycache__/test_copyright.cpython-310-pytest-9.2.0.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/__pycache__/test_flake8.cpython-310-pytest-9.2.0.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/__pycache__/test_pep257.cpython-310-pytest-9.2.0.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/__pycache__/test_swarm_search_planner.cpython-310.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/__pycache__/test_swarm_search_planner.cpython-310-pytest-9.2.0.pyc
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/test_copyright.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/test_flake8.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/test_flake8.py.pre_api_fix
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/test_flake8.py.pre_fix_backup
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/test_pep257.py
+/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/src/drone_perception/test/test_swarm_search_planner.py
+
+========== 2. YOLO DETECTOR SOURCE ==========
+#!/usr/bin/env python3
+
+import json
+import time
+
+import cv2
+import numpy as np
+import rclpy
+
+from rclpy.node import Node
+from rclpy.qos import qos_profile_sensor_data
+from sensor_msgs.msg import Image
+from std_msgs.msg import String
+from ultralytics import YOLO
+
+
+class YoloPersonDetector(Node):
+
+    def __init__(self):
+        super().__init__('yolo_person_detector')
+
+        self.declare_parameter(
+            'image_topic', '/uav_1/camera/front/image'
+        )
+        self.declare_parameter(
+            'model_path', 'yolo26n.pt'
+        )
+        self.declare_parameter('confidence', 0.35)
+        self.declare_parameter('image_size', 960)
+        self.declare_parameter('device', 0)
+
+        image_topic = self.get_parameter('image_topic').value
+        model_path = self.get_parameter('model_path').value
+        self.confidence = float(
+            self.get_parameter('confidence').value
+        )
+        self.image_size = int(
+            self.get_parameter('image_size').value
+        )
+        self.device = int(
+            self.get_parameter('device').value
+        )
+
+        self.get_logger().info(
+            f'Loading YOLO model: {model_path}'
+        )
+        self.model = YOLO(model_path)
+
+        self.detection_pub = self.create_publisher(
+            String,
+            '/uav_1/detections/person',
+            10
+        )
+
+        self.image_pub = self.create_publisher(
+            Image,
+            '/uav_1/camera/front/detections',
+            10
+        )
+
+        self.image_sub = self.create_subscription(
+            Image,
+            image_topic,
+            self.image_callback,
+            qos_profile_sensor_data
+        )
+
+        self.frame_count = 0
+        self.last_log_time = time.time()
+
+        self.get_logger().info(
+            f'Subscribed to: {image_topic}'
+        )
+        self.get_logger().info(
+            'Publishing detections: /uav_1/detections/person'
+        )
+        self.get_logger().info(
+            'Publishing annotated image: '
+            '/uav_1/camera/front/detections'
+        )
+
+    def image_to_bgr(self, msg):
+
+        raw = np.frombuffer(msg.data, dtype=np.uint8)
+
+        if msg.encoding in ('rgb8', 'bgr8'):
+            channels = 3
+        elif msg.encoding in ('rgba8', 'bgra8'):
+            channels = 4
+        elif msg.encoding == 'mono8':
+            channels = 1
+        else:
+            raise ValueError(
+                f'Unsupported image encoding: {msg.encoding}'
+            )
+
+        rows = raw.reshape(msg.height, msg.step)
+        pixels = rows[:, :msg.width * channels]
+
+        if channels == 1:
+            image = pixels.reshape(
+                msg.height, msg.width
+            )
+            return cv2.cvtColor(
+                image, cv2.COLOR_GRAY2BGR
+            )
+
+        image = pixels.reshape(
+            msg.height, msg.width, channels
+        )
+
+        if msg.encoding == 'rgb8':
+            return cv2.cvtColor(
+                image, cv2.COLOR_RGB2BGR
+            )
+
+        if msg.encoding == 'rgba8':
+            return cv2.cvtColor(
+                image, cv2.COLOR_RGBA2BGR
+            )
+
+        if msg.encoding == 'bgra8':
+            return cv2.cvtColor(
+                image, cv2.COLOR_BGRA2BGR
+            )
+
+        return image.copy()
+
+    def publish_annotated_image(self, frame, header):
+
+        output = Image()
+        output.header = header
+        output.height = frame.shape[0]
+        output.width = frame.shape[1]
+        output.encoding = 'bgr8'
+        output.is_bigendian = 0
+        output.step = frame.shape[1] * 3
+        output.data = frame.tobytes()
+
+        self.image_pub.publish(output)
+
+    def image_callback(self, msg):
+
+        try:
+            frame = self.image_to_bgr(msg)
+
+            results = self.model.predict(
+                source=frame,
+                classes=[0],
+                conf=self.confidence,
+                imgsz=self.image_size,
+                device=self.device,
+                verbose=False,
+                max_det=20
+            )
+
+            result = results[0]
+            detections = []
+
+            if result.boxes is not None:
+                for box in result.boxes:
+                    xyxy = (
+                        box.xyxy[0]
+                        .detach()
+                        .cpu()
+                        .numpy()
+                        .tolist()
+                    )
+
+                    confidence = float(
+                        box.conf[0].detach().cpu().item()
+                    )
+
+                    detections.append({
+                        'class': 'person',
+                        'class_id': 0,
+                        'confidence': round(confidence, 4),
+                        'bbox': [
+                            round(float(v), 2) for v in xyxy
+                        ]
+                    })
+
+            payload = {
+                'vehicle_id': 'uav_1',
+                'source_topic': '/uav_1/camera/front/image',
+                'stamp_sec': int(msg.header.stamp.sec),
+                'stamp_nanosec': int(msg.header.stamp.nanosec),
+                'image_width': int(msg.width),
+                'image_height': int(msg.height),
+                'person_count': len(detections),
+                'detections': detections
+            }
+
+            output_msg = String()
+            output_msg.data = json.dumps(payload)
+            self.detection_pub.publish(output_msg)
+
+            annotated = result.plot()
+            self.publish_annotated_image(
+                annotated, msg.header
+            )
+
+            self.frame_count += 1
+            now = time.time()
+
+            if now - self.last_log_time >= 2.0:
+                self.get_logger().info(
+                    f'Frames={self.frame_count}, '
+                    f'persons={len(detections)}, '
+                    f'confidence_threshold={self.confidence}'
+                )
+                self.last_log_time = now
+
+        except Exception as exc:
+            self.get_logger().error(
+                f'Detection error: {exc}'
+            )
+
+
+def main(args=None):
+
+    rclpy.init(args=args)
+    node = YoloPersonDetector()
+
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()
+
+========== 3. SWARM COORDINATOR SOURCE ==========
+#!/usr/bin/env python3
+
+import json
+import os
+import tempfile
+import time
+from pathlib import Path
+
+import rclpy
+from rclpy.node import Node
+from std_msgs.msg import String
+
+from drone_perception.swarm_search_planner import (
+    assign_priorities,
+    generate_sweep_path,
+)
+
+
+class SwarmAreaCoordinator(Node):
+
+    def __init__(self):
+        super().__init__('swarm_area_coordinator')
+
+        self.declare_parameter('area_size_m', 500.0)
+        self.declare_parameter('sector_size_m', 250.0)
+        self.declare_parameter('cell_size_m', 10.0)
+        self.declare_parameter('vehicle_count', 4)
+        self.declare_parameter('max_assigned_cells_per_uav', 625)
+        self.declare_parameter('default_search_priority', 3)
+        self.declare_parameter('priority_zones_json', '[]')
+        self.declare_parameter('telemetry_topic', '/swarm/telemetry')
+        self.declare_parameter('assignment_topic', '/swarm/assignments')
+        self.declare_parameter(
+            'coverage_topic', '/swarm/coverage_updates'
+        )
+        self.declare_parameter(
+            'checkpoint_path',
+            '~/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/'
+            'ros2_ws/data/swarm_mission_state.json',
+        )
+
+        self.area_size = float(
+            self.get_parameter('area_size_m').value
+        )
+        self.sector_size = float(
+            self.get_parameter('sector_size_m').value
+        )
+        self.cell_size = float(
+            self.get_parameter('cell_size_m').value
+        )
+        self.vehicle_count = int(
+            self.get_parameter('vehicle_count').value
+        )
+        self.max_assigned_cells = int(
+            self.get_parameter('max_assigned_cells_per_uav').value
+        )
+        self.default_search_priority = int(
+            self.get_parameter('default_search_priority').value
+        )
+        priority_zones_raw = str(
+            self.get_parameter('priority_zones_json').value
+        )
+        try:
+            self.priority_zones = json.loads(priority_zones_raw)
+        except json.JSONDecodeError as exc:
+            raise ValueError(f'Invalid priority_zones_json: {exc}') from exc
+        if not isinstance(self.priority_zones, list):
+            raise ValueError('priority_zones_json must contain a JSON list.')
+        if not 1 <= self.default_search_priority <= 5:
+            raise ValueError('default_search_priority must be from 1 to 5.')
+        self.checkpoint_path = Path(
+            str(self.get_parameter('checkpoint_path').value)
+        ).expanduser()
+
+        telemetry_topic = str(
+            self.get_parameter('telemetry_topic').value
+        )
+        assignment_topic = str(
+            self.get_parameter('assignment_topic').value
+        )
+        coverage_topic = str(
+            self.get_parameter('coverage_topic').value
+        )
+
+        if self.vehicle_count != 4:
+            raise ValueError('This coordinator requires 4 vehicles.')
+
+        if self.max_assigned_cells <= 0:
+            raise ValueError('max_assigned_cells_per_uav must be positive.')
+
+        if min(self.area_size, self.sector_size, self.cell_size) <= 0:
+            raise ValueError('All dimensions must be positive.')
+
+        if abs(self.area_size - 2.0 * self.sector_size) > 1e-6:
+            raise ValueError('Area must be twice the sector size.')
+
+        grid_float = self.area_size / self.cell_size
+        if abs(grid_float - round(grid_float)) > 1e-8:
+            raise ValueError('Area must be divisible by cell size.')
+
+        sector_cells_float = self.sector_size / self.cell_size
+        if abs(sector_cells_float - round(sector_cells_float)) > 1e-8:
+            raise ValueError('Sector size must be divisible by cell size.')
+
+        self.grid_size = int(round(grid_float))
+        self.cells_per_sector_side = int(round(sector_cells_float))
+
+        self.vehicle_states = {
+            i: 'UNKNOWN' for i in range(self.vehicle_count)
+        }
+        self.seen_online = set()
+
+        self.sectors = {
+            'S0': {'primary_uav': 0, 'cell_ids': [], 'reassignment_count': 0},
+            'S1': {'primary_uav': 1, 'cell_ids': [], 'reassignment_count': 0},
+            'S2': {'primary_uav': 2, 'cell_ids': [], 'reassignment_count': 0},
+            'S3': {'primary_uav': 3, 'cell_ids': [], 'reassignment_count': 0},
+        }
+
+        # Every cell has one permanent ID and at most one current owner.
+        # Visited cells remain visited and are never reassigned.
+        self.cells = {}
+        self.cell_to_sector = {}
+
+        half = self.cells_per_sector_side
+
+        for row in range(self.grid_size):
+            for col in range(self.grid_size):
+
+                if row < half and col < half:
+                    sector_id = 'S0'
+                elif row < half and col >= half:
+                    sector_id = 'S1'
+                elif row >= half and col < half:
+                    sector_id = 'S2'
+                else:
+                    sector_id = 'S3'
+
+                cell_id = f'r{row:02d}c{col:02d}'
+
+                self.cells[cell_id] = {
+                    'row': row,
+                    'col': col,
+                    'sector_id': sector_id,
+                    'assigned_to': None,
+                    'visited': False,
+                    'status': 'PENDING',
+                    'coverage_fraction': 0.0,
+                    'priority': self.default_search_priority,
+                    'center_x': (col + 0.5) * self.cell_size,
+                    'center_y': (row + 0.5) * self.cell_size,
+                }
+
+                self.cell_to_sector[cell_id] = sector_id
+                self.sectors[sector_id]['cell_ids'].append(cell_id)
+
+        priority_cells = [
+            {
+                'cell_id': cell_id,
+                'row': cell['row'],
+                'col': cell['col'],
+                'center_x': cell['center_x'],
+                'center_y': cell['center_y'],
+                'priority': self.default_search_priority,
+            }
+            for cell_id, cell in self.cells.items()
+        ]
+        assign_priorities(
+            priority_cells,
+            self.priority_zones,
+            self.default_search_priority,
+        )
+        for priority_cell in priority_cells:
+            self.cells[priority_cell['cell_id']]['priority'] = (
+                priority_cell['priority']
+            )
+
+        self.coverage_updates_received = 0
+        self.accepted_cell_reports = 0
+        self.rejected_cell_reports = 0
+
+        # Restore completed search work. UAV ownership is deliberately
+        # not restored; it must be rebuilt from fresh telemetry.
+        self.checkpoint_write_enabled = True
+        checkpoint_status = self.load_checkpoint()
+
+        if checkpoint_status != 'unsafe':
+            self.save_checkpoint()
+        else:
+            self.get_logger().error(
+                'Checkpoint writes disabled because the existing '
+                'checkpoint could not be safely quarantined.'
+            )
+
+        self.assignment_pub = self.create_publisher(
+            String, assignment_topic, 10
+        )
+
+        self.telemetry_sub = self.create_subscription(
+            String,
+            telemetry_topic,
+            self.telemetry_callback,
+            10,
+        )
+
+        self.coverage_sub = self.create_subscription(
+            String,
+            coverage_topic,
+            self.coverage_callback,
+            10,
+        )
+
+        self.get_logger().info(
+            f'Area: {self.area_size:.0f} x {self.area_size:.0f} m.'
+        )
+        self.get_logger().info(
+            f'Grid: {self.grid_size} x {self.grid_size} '
+            f'({len(self.cells)} cells).'
+        )
+        self.get_logger().info(
+            f'Cell resolution: {self.cell_size:.1f} m.'
+        )
+        self.get_logger().info(
+            'Four sectors initialized.'
+        )
+        self.get_logger().info(
+            f'Telemetry input: {telemetry_topic}'
+        )
+        self.get_logger().info(
+            f'Coverage input: {coverage_topic}'
+        )
+        self.get_logger().info(
+            f'Assignment output: {assignment_topic}'
+        )
+        self.get_logger().warning(
+            'Planning only. No PX4 flight commands are sent.'
+        )
+
+    def load_checkpoint(self):
+        """Load and validate persistent mission progress."""
+        if not self.checkpoint_path.exists():
+            self.get_logger().info(
+                f'No mission checkpoint found at {self.checkpoint_path}. '
+                'Starting with empty coverage.'
+            )
+            return 'missing'
+
+        try:
+            with self.checkpoint_path.open('r', encoding='utf-8') as stream:
+                data = json.load(stream)
+
+            if not isinstance(data, dict):
+                raise ValueError('Checkpoint root must be a JSON object.')
+
+            schema = data.get('schema_version')
+            if isinstance(schema, bool) or schema not in (1, 2):
+                raise ValueError('Unsupported checkpoint schema version.')
+
+            config = data.get('grid_configuration')
+            if not isinstance(config, dict):
+                raise ValueError('grid_configuration must be an object.')
+
+            expected = {
+                'area_size_m': self.area_size,
+                'sector_size_m': self.sector_size,
+                'cell_size_m': self.cell_size,
+                'grid_size': self.grid_size,
+                'vehicle_count': self.vehicle_count,
+            }
+
+            for key, expected_value in expected.items():
+                actual_value = config.get(key)
+                if actual_value != expected_value:
+                    raise ValueError(
+                        f'Checkpoint configuration mismatch for {key}: '
+                        f'{actual_value} != {expected_value}'
+                    )
+
+            visited_ids = data.get('visited_cell_ids')
+            if not isinstance(visited_ids, list):
+                raise ValueError('visited_cell_ids must be a list.')
+
+            if any(
+                not isinstance(cell_id, str)
+                or cell_id not in self.cells
+                for cell_id in visited_ids
+            ):
+                raise ValueError(
+                    'Checkpoint contains invalid or unknown cell IDs.'
+                )
+
+            if len(visited_ids) != len(set(visited_ids)):
+                raise ValueError('Checkpoint contains duplicate cell IDs.')
+
+            sector_counts = data.get('sector_reassignment_counts')
+            if not isinstance(sector_counts, dict):
+                raise ValueError(
+                    'sector_reassignment_counts must be an object.'
+                )
+
+            if set(sector_counts) != set(self.sectors):
+                raise ValueError(
+                    'Checkpoint sector IDs do not match the current mission.'
+                )
+
+            validated_counts = {}
+            for sector_id in self.sectors:
+                count = sector_counts[sector_id]
+                if (
+                    not isinstance(count, int)
+                    or isinstance(count, bool)
+                    or count < 0
+                ):
+                    raise ValueError(
+                        f'Invalid reassignment count for {sector_id}.'
+                    )
+                validated_counts[sector_id] = count
+
+            statistics = data.get('coverage_statistics')
+            if not isinstance(statistics, dict):
+                raise ValueError('coverage_statistics must be an object.')
+
+            restored_statistics = {}
+            for key in (
+                'coverage_updates_received',
+                'accepted_cell_reports',
+                'rejected_cell_reports',
+            ):
+                value = statistics.get(key)
+                if (
+                    not isinstance(value, int)
+                    or isinstance(value, bool)
+                    or value < 0
+                ):
+                    raise ValueError(
+                        f'Invalid or missing checkpoint statistic: {key}.'
+                    )
+                restored_statistics[key] = value
+
+            # Validate schema-2 progress before applying any restored state.
+            restored_progress = {}
+            if schema == 2:
+                progress_data = data.get('cell_progress')
+                if not isinstance(progress_data, dict):
+                    raise ValueError('cell_progress must be an object.')
+                for cell_id, progress in progress_data.items():
+                    if cell_id not in self.cells or not isinstance(progress, dict):
+                        raise ValueError('Invalid cell_progress entry.')
+                    status = progress.get('status')
+                    fraction = progress.get('coverage_fraction')
+                    priority = progress.get('priority')
+                    if status not in ('PENDING', 'IN_PROGRESS', 'COMPLETE'):
+                        raise ValueError(f'Invalid status for {cell_id}.')
+                    if (
+                        isinstance(fraction, bool)
+                        or not isinstance(fraction, (int, float))
+                        or not 0.0 <= fraction <= 1.0
+                    ):
+                        raise ValueError(f'Invalid coverage fraction for {cell_id}.')
+                    if (
+                        isinstance(priority, bool)
+                        or not isinstance(priority, int)
+                        or not 1 <= priority <= 5
+                    ):
+                        raise ValueError(f'Invalid priority for {cell_id}.')
+                    if status == 'COMPLETE' and fraction != 1.0:
+                        raise ValueError(f'Complete cell {cell_id} must have fraction 1.0.')
+                    if status == 'PENDING' and fraction != 0.0:
+                        raise ValueError(f'Pending cell {cell_id} must have fraction 0.0.')
+                    if status == 'IN_PROGRESS' and not 0.0 < fraction < 1.0:
+                        raise ValueError(
+                            f'In-progress cell {cell_id} needs '
+                            'fraction between 0 and 1.'
+                        )
+                    restored_progress[cell_id] = (status, float(fraction), priority)
+
+            # A completed cell must agree with the legacy visited list.
+            if schema == 2:
+                progress_complete = {
+                    cell_id for cell_id, value in restored_progress.items()
+                    if value[0] == 'COMPLETE'
+                }
+                if progress_complete != set(visited_ids):
+                    raise ValueError('visited_cell_ids and cell_progress disagree.')
+
+            # Apply state only after every field has passed validation.
+            for cell_id in visited_ids:
+                self.cells[cell_id]['visited'] = True
+                self.cells[cell_id]['status'] = 'COMPLETE'
+                self.cells[cell_id]['coverage_fraction'] = 1.0
+                self.cells[cell_id]['assigned_to'] = None
+            for cell_id, (status, fraction, priority) in restored_progress.items():
+                cell = self.cells[cell_id]
+                cell['status'] = status
+                cell['coverage_fraction'] = fraction
+                cell['priority'] = priority
+                cell['visited'] = status == 'COMPLETE'
+                cell['assigned_to'] = None
+
+            for sector_id, count in validated_counts.items():
+                self.sectors[sector_id]['reassignment_count'] = count
+
+            self.coverage_updates_received = (
+                restored_statistics['coverage_updates_received']
+            )
+            self.accepted_cell_reports = (
+                restored_statistics['accepted_cell_reports']
+            )
+            self.rejected_cell_reports = (
+                restored_statistics['rejected_cell_reports']
+            )
+
+            self.get_logger().info(
+                f'Restored {len(visited_ids)} visited cells from checkpoint.'
+            )
+            self.get_logger().info(
+                'Restored sector reassignment counts and coverage statistics.'
+            )
+            self.get_logger().info(
+                'Previous UAV ownership was not restored; '
+                'fresh telemetry will rebuild assignments.'
+            )
+            return 'loaded'
+
+        except (OSError, ValueError, TypeError, json.JSONDecodeError) as exc:
+            self.get_logger().error(
+                f'Checkpoint rejected: {exc}'
+            )
+
+            # Preserve the rejected file for diagnosis/recovery.
+            quarantine_path = self.checkpoint_path.with_name(
+                f'{self.checkpoint_path.name}.corrupt.{time.time_ns()}'
+            )
+
+            try:
+                os.replace(self.checkpoint_path, quarantine_path)
+                self.get_logger().warning(
+                    f'Rejected checkpoint preserved at {quarantine_path}'
+                )
+                return 'quarantined'
+
+            except OSError as quarantine_error:
+                self.checkpoint_write_enabled = False
+                self.get_logger().error(
+                    'Could not quarantine rejected checkpoint: '
+                    f'{quarantine_error}. Checkpoint writes disabled.'
+                )
+                return 'unsafe'
+
+    def save_checkpoint(self):
+        """Atomically save mission progress and sync the containing directory."""
+        if not getattr(self, 'checkpoint_write_enabled', True):
+            self.get_logger().error(
+                'Checkpoint save skipped because checkpoint writes are disabled.'
+            )
+            return False
+
+        temporary_path = None
+
+        data = {
+            'schema_version': 2,
+            'saved_at_unix': time.time(),
+            'grid_configuration': {
+                'area_size_m': self.area_size,
+                'sector_size_m': self.sector_size,
+                'cell_size_m': self.cell_size,
+                'grid_size': self.grid_size,
+                'vehicle_count': self.vehicle_count,
+            },
+            'visited_cell_ids': sorted(
+                cell_id
+                for cell_id, cell in self.cells.items()
+                if cell['status'] == 'COMPLETE'
+            ),
+            'cell_progress': {
+                cell_id: {
+                    'status': cell['status'],
+                    'coverage_fraction': cell['coverage_fraction'],
+                    'priority': cell['priority'],
+                }
+                for cell_id, cell in self.cells.items()
+                if cell['status'] != 'PENDING'
+                or cell['priority'] != self.default_search_priority
+            },
+            'sector_reassignment_counts': {
+                sector_id: sector['reassignment_count']
+                for sector_id, sector in self.sectors.items()
+            },
+            'coverage_statistics': {
+                'coverage_updates_received': self.coverage_updates_received,
+                'accepted_cell_reports': self.accepted_cell_reports,
+                'rejected_cell_reports': self.rejected_cell_reports,
+            },
+        }
+
+        try:
+            self.checkpoint_path.parent.mkdir(
+                parents=True, exist_ok=True
+            )
+
+            with tempfile.NamedTemporaryFile(
+                mode='w',
+                encoding='utf-8',
+                dir=str(self.checkpoint_path.parent),
+                prefix=f'.{self.checkpoint_path.name}.',
+                suffix='.tmp',
+                delete=False,
+            ) as stream:
+                temporary_path = Path(stream.name)
+                json.dump(data, stream, indent=2, sort_keys=True)
+                stream.write('\n')
+                stream.flush()
+                os.fsync(stream.fileno())
+
+            os.replace(temporary_path, self.checkpoint_path)
+            temporary_path = None
+
+            # Persist the directory entry update as well as file contents.
+            directory_fd = os.open(
+                str(self.checkpoint_path.parent),
+                os.O_RDONLY | getattr(os, 'O_DIRECTORY', 0),
+            )
+            try:
+                os.fsync(directory_fd)
+            finally:
+                os.close(directory_fd)
+
+            return True
+
+        except (OSError, TypeError, ValueError) as exc:
+            self.get_logger().error(
+                f'Failed to save mission checkpoint: {exc}'
+            )
+            return False
+
+        finally:
+            if temporary_path is not None:
+                try:
+                    temporary_path.unlink(missing_ok=True)
+                except OSError:
+                    pass
+
+    def online_loads(self):
+        """Count unvisited cells currently assigned to ONLINE UAVs."""
+        loads = {
+            vehicle_id: 0
+            for vehicle_id, state in self.vehicle_states.items()
+            if state == 'ONLINE'
+        }
+
+        for cell in self.cells.values():
+            owner = cell['assigned_to']
+            if (
+                not cell['visited']
+                and owner in loads
+            ):
+                loads[owner] += 1
+
+        return loads
+
+    def select_survivor(self, excluded_uav, loads=None):
+        """Select the least-loaded ONLINE UAV with remaining capacity."""
+        if loads is None:
+            loads = self.online_loads()
+
+        candidates = [
+            vehicle_id
+            for vehicle_id, load in loads.items()
+            if (
+                vehicle_id != excluded_uav
+                and load < self.max_assigned_cells
+            )
+        ]
+
+        if not candidates:
+            return None
+
+        return min(candidates, key=lambda i: (loads[i], i))
+
+    def telemetry_callback(self, msg):
+        try:
+            payload = json.loads(msg.data)
+            vehicles = payload.get('vehicles', [])
+            received_states = {}
+
+            for vehicle in vehicles:
+                vehicle_id = int(vehicle['vehicle_id'])
+
+                if vehicle_id not in self.vehicle_states:
+                    continue
+
+                state = str(vehicle['state']).upper()
+
+                if state not in ('ONLINE', 'STALE', 'OFFLINE'):
+                    state = 'UNKNOWN'
+
+                received_states[vehicle_id] = state
+
+        except (ValueError, TypeError, KeyError, json.JSONDecodeError) as exc:
+            self.get_logger().error(f'Invalid telemetry: {exc}')
+            return
+
+        # Detect vehicles transitioning from unavailable to ONLINE.
+        newly_online = [
+            vehicle_id
+            for vehicle_id, state in received_states.items()
+            if (
+                state == 'ONLINE'
+                and self.vehicle_states[vehicle_id] != 'ONLINE'
+            )
+        ]
+
+        self.vehicle_states.update(received_states)
+
+        for vehicle_id, state in self.vehicle_states.items():
+            if state == 'ONLINE':
+                self.seen_online.add(vehicle_id)
+
+        # Calculate current workload once. Update it as cells are allocated.
+        loads = self.online_loads()
+        reassigned_sectors = set()
+        capacity_blocked = 0
+
+        for cell_id, cell in self.cells.items():
+            if cell['visited']:
+                continue
+
+            owner = cell['assigned_to']
+            sector_id = cell['sector_id']
+            primary = self.sectors[sector_id]['primary_uav']
+
+            # Existing ONLINE owner keeps its cells.
+            if owner is not None:
+                owner_state = self.vehicle_states[owner]
+
+                if owner_state == 'ONLINE':
+                    continue
+
+                if owner_state == 'STALE':
+                    # Do not reassign during temporary telemetry loss.
+                    continue
+
+                # OFFLINE/UNKNOWN owner: release the cell.
+                cell['assigned_to'] = None
+                reassigned_sectors.add(sector_id)
+
+                # An assigned cell had a previous owner, so it can now
+                # be transferred to an available survivor.
+                survivor = self.select_survivor(owner, loads)
+
+                if survivor is not None:
+                    cell['assigned_to'] = survivor
+                    loads[survivor] += 1
+                else:
+                    capacity_blocked += 1
+
+                continue
+
+            # Cell has no current owner.
+            if self.vehicle_states[primary] == 'ONLINE':
+                if loads[primary] < self.max_assigned_cells:
+                    cell['assigned_to'] = primary
+                    loads[primary] += 1
+                else:
+                    # If the primary is full, another online UAV may help.
+                    survivor = self.select_survivor(primary, loads)
+
+                    if survivor is not None:
+                        cell['assigned_to'] = survivor
+                        loads[survivor] += 1
+                        reassigned_sectors.add(sector_id)
+                    else:
+                        capacity_blocked += 1
+
+                continue
+
+            # Do not steal a sector from a primary that has never connected.
+            if primary not in self.seen_online:
+                continue
+
+            # Primary was previously active but is now unavailable.
+            survivor = self.select_survivor(primary, loads)
+
+            if survivor is not None:
+                cell['assigned_to'] = survivor
+                loads[survivor] += 1
+                reassigned_sectors.add(sector_id)
+            else:
+                capacity_blocked += 1
+
+        # Recovery-aware balancing:
+        # Return unvisited cells in a recovered UAV's primary sector
+        # to that UAV. Never move visited cells or cells owned by
+        # unavailable/stale UAVs.
+        for recovered_uav in newly_online:
+
+            primary_sector = next(
+                (
+                    sector_id
+                    for sector_id, sector in self.sectors.items()
+                    if sector['primary_uav'] == recovered_uav
+                ),
+                None,
+            )
+
+            if primary_sector is None:
+                continue
+
+            reclaimed = 0
+
+            for cell_id in self.sectors[primary_sector]['cell_ids']:
+                cell = self.cells[cell_id]
+
+                if cell['visited']:
+                    continue
+
+                old_owner = cell['assigned_to']
+
+                if old_owner is None or old_owner == recovered_uav:
+                    continue
+
+                if self.vehicle_states[old_owner] != 'ONLINE':
+                    continue
+
+                if loads.get(recovered_uav, 0) >= self.max_assigned_cells:
+                    break
+
+                cell['assigned_to'] = recovered_uav
+                loads[old_owner] -= 1
+                loads[recovered_uav] += 1
+                reclaimed += 1
+
+            if reclaimed:
+                reassigned_sectors.add(primary_sector)
+                self.get_logger().info(
+                    f'UAV{recovered_uav} recovered: '
+                    f'reclaimed {reclaimed} unvisited cells '
+                    f'from {primary_sector}.'
+                )
+
+        for sector_id in reassigned_sectors:
+            self.sectors[sector_id]['reassignment_count'] += 1
+            self.get_logger().warning(
+                f'{sector_id}: cells reassigned within UAV capacity limits.'
+            )
+
+        if reassigned_sectors:
+            self.save_checkpoint()
+
+        if capacity_blocked:
+            self.get_logger().warning(
+                f'{capacity_blocked} cells remain unassigned: '
+                'no ONLINE UAV has available capacity.'
+            )
+
+        self.publish_assignments()
+
+    def coverage_callback(self, msg):
+        """Accept legacy completion reports or validated partial progress."""
+        try:
+            payload = json.loads(msg.data)
+            vehicle_id = int(payload['vehicle_id'])
+
+            if vehicle_id not in self.vehicle_states:
+                raise ValueError('Unknown vehicle ID.')
+
+            if 'cell_updates' in payload:
+                updates = payload['cell_updates']
+                if not isinstance(updates, list):
+                    raise ValueError('cell_updates must be a list.')
+                normalized = []
+                for update in updates:
+                    if not isinstance(update, dict):
+                        raise ValueError('Each cell update must be an object.')
+                    normalized.append((
+                        update.get('cell_id'),
+                        update.get('status'),
+                        update.get('coverage_fraction'),
+                    ))
+            else:
+                cell_ids = payload.get('cell_ids')
+                if not isinstance(cell_ids, list):
+                    raise ValueError('cell_ids must be a list.')
+                normalized = [
+                    (cell_id, 'COMPLETE', 1.0)
+                    for cell_id in cell_ids
+                ]
+
+        except (ValueError, TypeError, KeyError, json.JSONDecodeError) as exc:
+            self.get_logger().error(f'Invalid coverage update: {exc}')
+            return
+
+        self.coverage_updates_received += 1
+        accepted = 0
+        rejected = 0
+
+        for cell_id, status, fraction in normalized:
+            if not isinstance(cell_id, str) or cell_id not in self.cells:
+                rejected += 1
+                continue
+
+            if status not in ('IN_PROGRESS', 'COMPLETE'):
+                rejected += 1
+                continue
+
+            if (
+                isinstance(fraction, bool)
+                or not isinstance(fraction, (int, float))
+                or not 0.0 < fraction <= 1.0
+            ):
+                rejected += 1
+                continue
+
+            fraction = float(fraction)
+            if status == 'COMPLETE' and fraction != 1.0:
+                rejected += 1
+                continue
+            if status == 'IN_PROGRESS' and fraction >= 1.0:
+                rejected += 1
+                continue
+
+            cell = self.cells[cell_id]
+
+            # Only the current owner may report progress.
+            if cell['assigned_to'] != vehicle_id:
+                rejected += 1
+                continue
+
+            # Completed cells are immutable.
+            if cell['status'] == 'COMPLETE':
+                rejected += 1
+                continue
+
+            # Progress is monotonic; stale reports cannot roll it back.
+            if fraction < cell['coverage_fraction']:
+                rejected += 1
+                continue
+
+            if status == 'COMPLETE':
+                cell['status'] = 'COMPLETE'
+                cell['coverage_fraction'] = 1.0
+                cell['visited'] = True
+                cell['assigned_to'] = None
+            else:
+                cell['status'] = 'IN_PROGRESS'
+                cell['coverage_fraction'] = fraction
+
+            accepted += 1
+
+        self.accepted_cell_reports += accepted
+        self.rejected_cell_reports += rejected
+
+        self.save_checkpoint()
+
+        if accepted:
+            self.get_logger().info(
+                f'UAV{vehicle_id}: accepted {accepted} cell progress updates.'
+            )
+        if rejected:
+            self.get_logger().warning(
+                f'UAV{vehicle_id}: rejected {rejected} invalid, unowned, '
+                'duplicate, or regressive progress reports.'
+            )
+
+        self.publish_assignments()
+
+    def get_sector_state(self, sector_id):
+        sector = self.sectors[sector_id]
+        cells = [
+            self.cells[cell_id]
+            for cell_id in sector['cell_ids']
+        ]
+
+        visited_count = sum(1 for cell in cells if cell['visited'])
+
+        if visited_count == len(cells):
+            return 'COMPLETE'
+
+        owners = {
+            cell['assigned_to']
+            for cell in cells
+            if not cell['visited'] and cell['assigned_to'] is not None
+        }
+
+        unassigned_count = sum(
+            1 for cell in cells
+            if not cell['visited'] and cell['assigned_to'] is None
+        )
+
+        stale_owner_present = any(
+            self.vehicle_states[owner] == 'STALE'
+            for owner in owners
+        )
+
+        if stale_owner_present:
+            return 'TELEMETRY_DEGRADED'
+
+        if unassigned_count:
+            loads = self.online_loads()
+            has_capacity = any(
+                load < self.max_assigned_cells
+                for load in loads.values()
+            )
+
+            if not has_capacity:
+                return 'CAPACITY_EXCEEDED'
+
+            if owners:
+                return 'PARTIALLY_ASSIGNED'
+
+        if owners:
+            primary = sector['primary_uav']
+
+            if (
+                len(owners) > 1
+                or any(owner != primary for owner in owners)
+                or sector['reassignment_count'] > 0
+            ):
+                return 'REASSIGNED'
+
+            return 'ASSIGNED'
+
+        primary = sector['primary_uav']
+
+        if primary not in self.seen_online:
+            return 'WAITING_FOR_PRIMARY'
+
+        return 'REASSIGNMENT_REQUIRED'
+
+    def publish_assignments(self):
+        total_cells = len(self.cells)
+        visited_total = sum(
+            1 for cell in self.cells.values() if cell['visited']
+        )
+
+        sector_output = []
+
+        for sector_id, sector in self.sectors.items():
+
+            grouped_assignments = {
+                str(i): []
+                for i in range(self.vehicle_count)
+            }
+
+            visited_ids = []
+            unassigned_ids = []
+            assigned_vehicles = set()
+
+            for cell_id in sector['cell_ids']:
+                cell = self.cells[cell_id]
+
+                if cell['visited']:
+                    visited_ids.append(cell_id)
+                elif cell['assigned_to'] is not None:
+                    owner = cell['assigned_to']
+                    grouped_assignments[str(owner)].append(cell_id)
+                    assigned_vehicles.add(owner)
+                else:
+                    unassigned_ids.append(cell_id)
+
+            visited_count = len(visited_ids)
+            in_progress_ids = [
+                cell_id for cell_id in sector['cell_ids']
+                if self.cells[cell_id]['status'] == 'IN_PROGRESS'
+            ]
+            sector_total = len(sector['cell_ids'])
+            uncovered_count = sector_total - visited_count
+
+            sector_output.append({
+                'sector_id': sector_id,
+                'primary_uav': sector['primary_uav'],
+                'assigned_to': (
+                    next(iter(assigned_vehicles))
+                    if len(assigned_vehicles) == 1
+                    else None
+                ),
+                'assigned_vehicles': sorted(assigned_vehicles),
+                'state': self.get_sector_state(sector_id),
+                'bounds_m': self.get_sector_bounds(sector_id),
+                'total_cells': sector_total,
+                'visited_cells': visited_count,
+                'uncovered_cells': uncovered_count,
+                'unassigned_cells': len(unassigned_ids),
+                'unassigned_cell_ids': unassigned_ids,
+                'coverage_pct': (
+                    100.0 * visited_count / sector_total
+                ),
+                'reassignment_count': sector['reassignment_count'],
+                'cell_assignments': grouped_assignments,
+                'visited_cell_ids': visited_ids,
+                'in_progress_cell_ids': in_progress_ids,
+                'pending_cells': sum(
+                    1 for cell_id in sector['cell_ids']
+                    if self.cells[cell_id]['status'] == 'PENDING'
+                ),
+                'in_progress_cells': len(in_progress_ids),
+            })
+
+        vehicle_paths = []
+        for vehicle_id in range(self.vehicle_count):
+            assigned = [
+                {
+                    'cell_id': cell_id,
+                    'row': cell['row'],
+                    'col': cell['col'],
+                    'center_x': cell['center_x'],
+                    'center_y': cell['center_y'],
+                    'priority': cell['priority'],
+                    'status': cell['status'],
+                    'coverage_fraction': cell['coverage_fraction'],
+                }
+                for cell_id, cell in self.cells.items()
+                if cell['assigned_to'] == vehicle_id
+                and cell['status'] != 'COMPLETE'
+            ]
+            path = []
+            for priority in range(1, 6):
+                priority_cells = [
+                    cell for cell in assigned
+                    if cell['priority'] == priority
+                ]
+                for waypoint in generate_sweep_path(priority_cells):
+                    cell = self.cells[waypoint['cell_id']]
+                    path.append({
+                        **waypoint,
+                        'sequence': len(path),
+                        'status': cell['status'],
+                        'coverage_fraction': cell['coverage_fraction'],
+                    })
+            vehicle_paths.append({
+                'vehicle_id': vehicle_id,
+                'waypoint_count': len(path),
+                'waypoints': path,
+            })
+
+        output = {
+            'timestamp_unix': time.time(),
+            'mission_frame': {
+                'type': 'local_cartesian',
+                'x_axis': 'east',
+                'y_axis': 'north',
+                'origin': 'mission_origin_not_yet_configured',
+                'area_size_m': self.area_size,
+            },
+            'allocation_policy': {
+                'max_assigned_cells_per_uav': self.max_assigned_cells,
+                'capacity_unit': 'unvisited_cells',
+                'only_online_uavs_receive_new_assignments': True,
+                'over_capacity_assignments_allowed': False,
+            },
+            'cell_grid': {
+                'rows': self.grid_size,
+                'columns': self.grid_size,
+                'cell_size_m': self.cell_size,
+                'total_cells': total_cells,
+                'cell_id_format': 'r<row>c<column>',
+            },
+            'vehicle_states': [
+                {
+                    'vehicle_id': vehicle_id,
+                    'namespace': f'/uav_{vehicle_id}',
+                    'state': state,
+                }
+                for vehicle_id, state in self.vehicle_states.items()
+            ],
+            'sectors': sector_output,
+            'search_planning': {
+                'enabled': True,
+                'priority_scale': '1=highest, 5=lowest',
+                'default_priority': self.default_search_priority,
+                'priority_zones_configured': len(self.priority_zones),
+                'path_type': 'priority_ordered_boustrophedon_cell_centres',
+                'paths': vehicle_paths,
+                'note': (
+                    'Geometric cell-centre paths only; obstacle avoidance, '
+                    'vehicle dynamics, and flyability validation are not included.'
+                ),
+            },
+            'coverage_tracking': {
+                'enabled': True,
+                'coverage_update_topic': '/swarm/coverage_updates',
+                'updates_received': self.coverage_updates_received,
+                'accepted_cell_reports': self.accepted_cell_reports,
+                'rejected_cell_reports': self.rejected_cell_reports,
+                'visited_cells': visited_total,
+                'complete_cells': visited_total,
+                'in_progress_cells': sum(
+                    1 for cell in self.cells.values()
+                    if cell['status'] == 'IN_PROGRESS'
+                ),
+                'pending_cells': sum(
+                    1 for cell in self.cells.values()
+                    if cell['status'] == 'PENDING'
+                ),
+                'uncovered_cells': total_cells - visited_total,
+                'unassigned_cells': sum(
+                    1 for cell in self.cells.values()
+                    if not cell['visited'] and cell['assigned_to'] is None
+                ),
+                'overall_coverage_pct': (
+                    100.0 * visited_total / total_cells
+                ),
+                'note': (
+                    'Coverage changes only when an assigned UAV reports '
+                    'valid cell IDs. No automatic sensor-based coverage '
+                    'detection is connected yet.'
+                ),
+            },
+            'payload': {
+                'vehicle_id': 0,
+                'mass_kg': 0.150,
+                'role': 'DELIVERY_PAYLOAD',
+                'separate_from_search_sector_assignment': True,
+            },
+            'flight_commands_enabled': False,
+        }
+
+        message = String()
+        message.data = json.dumps(output)
+        self.assignment_pub.publish(message)
+
+    def get_sector_bounds(self, sector_id):
+        half = self.sector_size
+
+        bounds = {
+            'S0': (0.0, half, 0.0, half),
+            'S1': (half, self.area_size, 0.0, half),
+            'S2': (0.0, half, half, self.area_size),
+            'S3': (half, self.area_size, half, self.area_size),
+        }
+
+        x_min, x_max, y_min, y_max = bounds[sector_id]
+
+        return {
+            'x_min': x_min,
+            'x_max': x_max,
+            'y_min': y_min,
+            'y_max': y_max,
+        }
+
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = SwarmAreaCoordinator()
+
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.save_checkpoint()
+        node.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()
+
+========== 4. PACKAGE SETUP ==========
+
+from setuptools import find_packages, setup
+
+import os
+from glob import glob
+
+package_name = 'drone_perception'
+
+setup(
+    name=package_name,
+    version='0.0.0',
+    packages=find_packages(exclude=['test']),
+    data_files=[
+        (
+            'share/ament_index/resource_index/packages',
+            ['resource/' + package_name]
+        ),
+        (
+            'share/' + package_name,
+            ['package.xml']
+        ),
+        (
+            os.path.join('share', package_name, 'launch'),
+            glob('launch/*.launch.py')
+        ),
+    ],
+    install_requires=['setuptools'],
+    zip_safe=True,
+    maintainer='bhuvan',
+    maintainer_email='bhuvan@todo.todo',
+    description='Drone perception and sensor processing',
+    license='TODO: License declaration',
+    extras_require={
+        'test': [
+            'pytest',
+        ],
+    },
+    entry_points={
+        'console_scripts': [
+            'swarm_area_coordinator = drone_perception.swarm_area_coordinator:main',
+            'swarm_telemetry_monitor = drone_perception.swarm_telemetry_monitor:main',
+            'swarm_lidar_assessment_node = drone_perception.swarm_lidar_assessment_node:main',
+            'swarm_demo_simulator = drone_perception.swarm_demo_simulator:main',
+            'camera_node = drone_perception.camera_node:main',
+            'lidar_node = drone_perception.lidar_node:main',
+            'scan_processor_node = drone_perception.scan_processor_node:main',
+            'navigation_node = drone_perception.navigation_node:main',
+            'px4_offboard_controller = drone_perception.px4_offboard_controller:main',
+        ],
+    },
+)
+
+========== 5. PACKAGE XML ==========
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>drone_perception</name>
+  <version>0.0.0</version>
+  <description>TODO: Package description</description>
+  <maintainer email="arbind@todo.todo">arbind</maintainer>
+  <license>TODO: License declaration</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>px4_msgs</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
+
+========== 6. CURRENT R1 MISSION FILE ==========
+#!/usr/bin/env python3
+
+import json
+import queue
+import subprocess
+import threading
+import time
+from pathlib import Path
+
+import rclpy
+from rclpy.node import Node
+from std_msgs.msg import String
+
+WORLD = "village"
+ALTITUDE = 5.0
+INTERPOLATION_STEPS = 1
+FRAME_DELAY = 0.10
+SERVICE_TIMEOUT_MS = 15000
+
+VEHICLES = ["uav_0", "uav_1", "uav_2", "uav_3"]
+
+HOME = {
+    "uav_0": (-23.0, -23.0),
+    "uav_1": (23.0, -23.0),
+    "uav_2": (-23.0, 23.0),
+    "uav_3": (23.0, 23.0),
+}
+
+
+class FailureListener(Node):
+    def __init__(self, failure_queue):
+        super().__init__("r1_gazebo_failure_listener")
+        self.failure_queue = failure_queue
+
+        self.subscription = self.create_subscription(
+            String,
+            "/swarm/failure_command",
+            self.failure_callback,
+            10,
+        )
+
+        self.get_logger().info(
+            "Listening for UAV failures on /swarm/failure_command"
+        )
+
+    def failure_callback(self, msg):
+        try:
+            command = json.loads(msg.data)
+            vehicle_id = int(command["vehicle_id"])
+            action = str(command["action"]).upper()
+
+            if vehicle_id not in range(4):
+                raise ValueError("vehicle_id must be 0, 1, 2 or 3")
+
+            if action == "FAIL":
+                self.failure_queue.put(vehicle_id)
+                self.get_logger().warning(
+                    f"Failure command received for UAV{vehicle_id}"
+                )
+            elif action != "RECOVER":
+                raise ValueError("action must be FAIL or RECOVER")
+
+        except (ValueError, TypeError, KeyError, json.JSONDecodeError) as exc:
+            self.get_logger().error(f"Invalid failure command: {exc}")
+
+
+def make_path(sector):
+    row_start = (sector // 2) * 25
+    col_start = (sector % 2) * 25
+    cells = []
+
+    for local_row in range(25):
+        row = row_start + local_row
+        cols = list(range(col_start, col_start + 25))
+
+        if local_row % 2:
+            cols.reverse()
+
+        for col in cols:
+            cells.append({
+                "id": f"r{row:02d}c{col:02d}",
+                "row": row,
+                "col": col,
+            })
+
+    return cells
+
+
+def cell_position(cell):
+    return (
+        cell["col"] + 0.5 - 25.0,
+        cell["row"] + 0.5 - 25.0,
+    )
+
+
+def pose_vector_request(positions):
+    # IMPORTANT: Include only vehicles supplied in positions.
+    # Failed UAVs are therefore excluded from future pose updates.
+    parts = []
+
+    for vehicle, (x, y) in positions.items():
+        parts.append(
+            f'pose {{ name: "{vehicle}" '
+            f'position {{ x: {x:.3f} y: {y:.3f} z: {ALTITUDE:.3f} }} '
+            f'orientation {{ w: 1 }} }}'
+        )
+
+    return " ".join(parts)
+
+
+def send_batch(positions):
+    if not positions:
+        return
+
+    request = pose_vector_request(positions)
+    last_error = ""
+
+    for attempt in range(5):
+        try:
+            result = subprocess.run(
+                [
+                    "gz", "service",
+                    "-s", f"/world/{WORLD}/set_pose_vector",
+                    "--reqtype", "gz.msgs.Pose_V",
+                    "--reptype", "gz.msgs.Boolean",
+                    "--timeout", str(SERVICE_TIMEOUT_MS),
+                    "--req", request,
+                ],
+                capture_output=True,
+                text=True,
+                timeout=SERVICE_TIMEOUT_MS / 1000 + 2,
+            )
+
+            if result.returncode == 0 and "data: true" in result.stdout:
+                return
+
+            last_error = result.stdout + result.stderr
+
+        except subprocess.TimeoutExpired:
+            last_error = "Pose vector service timed out"
+
+        time.sleep(0.2)
+
+    raise RuntimeError(f"Gazebo batch pose update failed: {last_error}")
+
+
+def interpolate_to(current, targets):
+    if not targets:
+        return
+
+    starts = {
+        vehicle: current[vehicle]
+        for vehicle in targets
+    }
+
+    for step in range(1, INTERPOLATION_STEPS + 1):
+        alpha = step / INTERPOLATION_STEPS
+        frame = {}
+
+        for vehicle, (tx, ty) in targets.items():
+            sx, sy = starts[vehicle]
+            frame[vehicle] = (
+                sx + (tx - sx) * alpha,
+                sy + (ty - sy) * alpha,
+            )
+
+        send_batch(frame)
+        current.update(frame)
+        time.sleep(FRAME_DELAY)
+
+
+def main():
+    rclpy.init()
+
+    failure_queue = queue.Queue()
+    listener = FailureListener(failure_queue)
+
+    spin_thread = threading.Thread(
+        target=rclpy.spin,
+        args=(listener,),
+        daemon=True,
+    )
+    spin_thread.start()
+
+    queues = {
+        f"uav_{i}": make_path(i)
+        for i in range(4)
+    }
+
+    current = dict(HOME)
+    progress = {vehicle: 0 for vehicle in VEHICLES}
+    completed = set()
+    active = set(VEHICLES)
+    failed_vehicles = set()
+    reassigned = 0
+
+    print("\n========== R1 FOUR-DRONE SEARCH ==========")
+    print("Logical area: 500m x 500m")
+    print("Gazebo display: 50m x 50m")
+    print("Grid: 50 x 50 = 2500 cells")
+    print("Altitude: 5m fixed")
+    print("Pose updates: batched Pose_V")
+    print("Failure input: /swarm/failure_command")
+    print("Initial assignment: 625 cells per UAV")
+    print("Automatic failure: DISABLED")
+    print("Use a separate terminal to trigger UAV failure.")
+
+    print("\nPositioning drones at home...")
+    send_batch(current)
+
+    targets = {
+        vehicle: cell_position(queues[vehicle][0])
+        for vehicle in VEHICLES
+    }
+    interpolate_to(current, targets)
+
+    print("\nSEARCH STARTED")
+    print("Waiting for manual failure command when required.")
+
+    started = time.monotonic()
+    last_report = 0
+
+    def process_failures():
+        nonlocal reassigned
+
+        while True:
+            try:
+                vehicle_id = failure_queue.get_nowait()
+            except queue.Empty:
+                break
+
+            failed_vehicle = f"uav_{vehicle_id}"
+
+            if failed_vehicle not in active:
+                print(f"{failed_vehicle} is already inactive.")
+                continue
+
+            print("\n========== GAZEBO FAILURE EVENT ==========")
+            print(f"{failed_vehicle} FAILED at {current[failed_vehicle]}")
+            print(f"Cells completed by failed UAV: {progress[failed_vehicle]}")
+
+            # Remove it from the active set before any further pose updates.
+            active.remove(failed_vehicle)
+            failed_vehicles.add(failed_vehicle)
+
+            # Release only its remaining unsearched cells.
+            remaining = list(queues[failed_vehicle])
+            queues[failed_vehicle].clear()
+            reassigned += len(remaining)
+
+            survivors = sorted(active)
+
+            print("Unsearched cells released:", len(remaining))
+
+            if survivors:
+                for index, cell in enumerate(remaining):
+                    queues[survivors[index % len(survivors)]].append(cell)
+
+                for survivor in survivors:
+                    extra = sum(
+                        1 for cell in remaining
+                        if cell in queues[survivor]
+                    )
+                    print(f"{survivor} received {extra} extra cells")
+
+            else:
+                print("WARNING: No surviving UAVs available.")
+
+            print(
+                f"{failed_vehicle} is now frozen at its failure position. "
+                "It will receive no further pose updates."
+            )
+            print("==========================================\n")
+
+    try:
+        while active:
+            # Process commands before selecting the next movement.
+            process_failures()
+
+            if not active:
+                break
+
+            targets = {}
+            next_cells = {}
+
+            for vehicle in sorted(active):
+                if queues[vehicle]:
+                    cell = queues[vehicle].pop(0)
+                    next_cells[vehicle] = cell
+                    targets[vehicle] = cell_position(cell)
+
+            if not targets:
+                break
+
+            interpolate_to(current, targets)
+
+            for vehicle, cell in next_cells.items():
+                completed.add(cell["id"])
+                progress[vehicle] += 1
+
+            # Process a failure received during the movement.
+            process_failures()
+
+            if len(completed) - last_report >= 100:
+                last_report = len(completed)
+                print(
+                    f"Coverage: {len(completed)}/2500 "
+                    f"({len(completed) / 25:.1f}%)"
+                )
+
+            active = {
+                vehicle for vehicle in active
+                if queues[vehicle]
+            }
+
+    except KeyboardInterrupt:
+        print("\nMission interrupted by user.")
+        raise
+
+    search_finished = time.monotonic()
+    search_seconds = search_finished - started
+
+    print("\n========== SEARCH COMPLETE ==========")
+    print("Completed cells:", len(completed), "/ 2500")
+    print("Coverage:", f"{len(completed) / 25:.2f}%")
+
+    print("\n========== RETURN TO HOME ==========")
+
+    return_targets = {
+        vehicle: HOME[vehicle]
+        for vehicle in VEHICLES
+        if vehicle not in failed_vehicles
+    }
+
+    interpolate_to(current, return_targets)
+
+    print("Surviving UAVs returned home.")
+    print("Failed UAVs remain at their failure positions.")
+
+    total_seconds = time.monotonic() - started
+
+    result = {
+        "scenario": "R1_four_drone_manual_failure_return_home",
+        "simulation_type": "kinematic Gazebo pose-vector simulation",
+        "logical_area_m": [500, 500],
+        "gazebo_display_area_m": [50, 50],
+        "grid": [50, 50],
+        "cell_size_logical_m": 10,
+        "altitude_gazebo_m": ALTITUDE,
+        "total_cells": 2500,
+        "completed_cells": len(completed),
+        "coverage_percent": len(completed) / 25,
+        "failed_vehicles": sorted(failed_vehicles),
+        "reassigned_cells": reassigned,
+        "vehicle_cell_counts": progress,
+        "search_wall_seconds": search_seconds,
+        "search_plus_return_wall_seconds": total_seconds,
+        "return_home": {
+            vehicle: vehicle not in failed_vehicles
+            for vehicle in VEHICLES
+        },
+        "all_search_cells_completed": len(completed) == 2500,
+    }
+
+    output = Path("r1_results/gazebo_mission_results.json")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(result, indent=2))
+
+    print("\n========== FINAL R1 RESULTS ==========")
+    print("Coverage:", f"{len(completed) / 25:.2f}%")
+    print("Completed:", len(completed), "/ 2500")
+    print("Failed UAVs:", sorted(failed_vehicles))
+    print("Reassigned cells:", reassigned)
+    print("Vehicle counts:", progress)
+    print("Search wall time:", f"{search_seconds:.2f}s")
+    print("Search + return:", f"{total_seconds:.2f}s")
+    print("Results:", output)
+
+    assert len(completed) == 2500, "Search did not complete all cells."
+    assert failed_vehicles, "No failure was injected."
+
+    print("\nPASS: full search, manual failure, reassignment and return home.")
+
+    listener.destroy_node()
+    rclpy.shutdown()
+
+
+if __name__ == "__main__":
+    main()
+
+========== 7. GAZEBO VEHICLE MODELS ==========
+
+========== 8. GAZEBO PERSON MODELS ==========
+290-        </visual>
+291-      </link>
+292-    </model>
+293:    <model name="person_1">
+294-      <static>true</static>
+295-      <pose>-4 -2 0 0 0 0</pose>
+296-      <link name="link">
+297-        <visual name="body_visual">
+298-          <geometry>
+299-            <cylinder>
+300-              <radius>0.2</radius>
+301-              <length>0.8</length>
+302-            </cylinder>
+303-          </geometry>
+304-          <pose>0 0 0.9 0 0 0</pose>
+305-          <material>
+306-            <diffuse>0.1 0.2 0.9 1</diffuse>
+307-          </material>
+308-        </visual>
+309-        <visual name="head">
+310-          <geometry>
+311-            <sphere>
+312-              <radius>0.17</radius>
+313-            </sphere>
+314-          </geometry>
+315-          <pose>0 0 1.4 0 0 0</pose>
+316-          <material>
+317-            <diffuse>0.8 0.6 0.4 1</diffuse>
+318-          </material>
+319-        </visual>
+320-      </link>
+321-    </model>
+322:    <model name="person_2">
+323-      <static>true</static>
+324-      <pose>4 2 0 0 0 0</pose>
+325-      <link name="link">
+326-        <visual name="body_visual">
+327-          <geometry>
+328-            <cylinder>
+329-              <radius>0.2</radius>
+330-              <length>0.8</length>
+331-            </cylinder>
+332-          </geometry>
+333-          <pose>0 0 0.9 0 0 0</pose>
+334-          <material>
+335-            <diffuse>0.9 0.2 0.1 1</diffuse>
+336-          </material>
+337-        </visual>
+338-        <visual name="head">
+339-          <geometry>
+340-            <sphere>
+341-              <radius>0.17</radius>
+342-            </sphere>
+343-          </geometry>
+344-          <pose>0 0 1.4 0 0 0</pose>
+345-          <material>
+346-            <diffuse>0.8 0.6 0.4 1</diffuse>
+347-          </material>
+348-        </visual>
+349-      </link>
+350-    </model>
+351-    <model name="debris">
+352-      <static>true</static>
+353-      <pose>5 -5 0.4 0.1 0.2 0.3</pose>
+354-      <link name="link">
+355-        <collision name="collision">
+356-          <geometry>
+357-            <box>
+358-              <size>1.5 1 0.8</size>
+359-            </box>
+360-          </geometry>
+361-        </collision>
+362-        <visual name="visual">
+363-          <geometry>
+364-            <box>
+365-              <size>1.5 1 0.8</size>
+366-            </box>
+367-          </geometry>
+
+========== 9. ROS DELIVERY-RELATED TOPICS ==========
+/swarm/assignments
+/swarm/coverage_updates
+/swarm/failure_command
+/swarm/telemetry
+/uav_1/camera/front/detections
+/uav_1/camera/front/image
+/uav_1/detections/person
+
+========== 10. RUNNING PROJECT PROCESSES ==========
+  21998 S    /usr/bin/python3 /opt/ros/humble/bin/ros2 run drone_perception swarm_area_coordinator --ros-args -p max_assigned_cells_per_uav:=1875
+  22000 Sl   /usr/bin/python3 /home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/install/drone_perception/lib/drone_perception/swarm_area_coordinator --ros-args -p max_assigned_cells_per_uav:=1875
+  22011 S    /usr/bin/python3 /opt/ros/humble/bin/ros2 run drone_perception swarm_demo_simulator
+  22013 Sl   /usr/bin/python3 /home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/install/drone_perception/lib/drone_perception/swarm_demo_simulator
+  43738 Sl+  gz sim -s -r -v 1 /home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/PX4-Autopilot/Tools/simulation/gz/worlds/r1_swarm_world.sdf
+  45898 Sl+  ./.venvs/yolo26/bin/python src/drone_perception/drone_perception/yolo_person_detector.py --ros-args -p image_topic:=/uav_1/camera/front/image -p model_path:=/home/bhuvan/drone_project_source/MY_AUTONOMOUS_DRONE_SWARM/ros2_ws/yolo26n.pt -p confidence:=0.35 -p image_size:=960 -p device:=0
+
+========== 11. SAVED DETECTION EVIDENCE ==========
+total 12K
+-rw-r--r-- 1 bhuvan bhuvan 8.3K Dec 19 22:36 uav1_person_detection.jpg

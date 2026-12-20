@@ -122,3 +122,8 @@ flight_logs/
 
 # Gazebo model backup files
 *.camera_2hz_backup
+
+# Local submission archives
+SANCHARANETRA_GitHub_Upload.zip
+SwarmSAR_Project_Submission.zip
+swarm-autonomy.zip

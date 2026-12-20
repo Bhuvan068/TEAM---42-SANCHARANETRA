@@ -130,6 +130,9 @@ MY_AUTONOMOUS_DRONE_SWARM/
 ### R1 — Cooperative Swarm Search
 
 The project contains grid-based multi-UAV search simulations and Gazebo mission scenarios.
+<img width="1535" height="912" alt="Screenshot 2026-10-29 202535" src="https://github.com/user-attachments/assets/6f018bce-c64f-4c2f-b1ad-6d7639415e57" />
+<img width="1535" height="912" alt="Screenshot 2026-10-29 210633" src="https://github.com/user-attachments/assets/eb352c62-c310-4888-9123-a33902179bed" />
+<img width="1535" height="907" alt="Screenshot 2026-11-19 155000" src="https://github.com/user-attachments/assets/138e44a1-e44b-4379-b61e-09215c537641" />
 
 Available evidence:
 
@@ -163,6 +166,7 @@ Example detection evidence:
 
 
 `r1_results/detection_evidence/uav1_person_detection.jpg`
+
 
 Formal precision, recall, and real-world detection accuracy benchmarking remain necessary.
 

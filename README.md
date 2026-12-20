@@ -60,7 +60,9 @@ SANCHARANETRA aims to support disaster-response teams through cooperative UAV se
 
                    ROS 2 + PX4 + Gazebo
 ```
+<img width="1919" height="1143" alt="image" src="https://github.com/user-attachments/assets/fc814ae5-aad1-4c57-97eb-92685a47a3d8" />
 
+Figure 1. SANCHARANETRA multi-UAV simulation environment in Gazebo.
 ## Technology Stack
 
 | Component | Technologies |
@@ -134,6 +136,9 @@ Available evidence:
 - `r1_results/gazebo_mission_results.json`
 - `r1_results/r1_cell_coverage.csv`
 - `r1_results/r1_coverage_demo.svg`
+Figure 3. Grid-based search-area coverage visualization.
+<img width="1286" height="1059" alt="image" src="https://github.com/user-attachments/assets/bc0a16ba-88bf-406a-886c-b8cdcfff8833" />
+<img width="1127" height="654" alt="image" src="https://github.com/user-attachments/assets/f797762a-cf6b-40be-9dff-d5f767101d2e" />
 
 The Python grid/kinematic simulation and Gazebo kinematic mission are separate experiments. Their results should not be interpreted as proof of real-world flight performance or complete PX4 SITL validation.
 
@@ -146,6 +151,10 @@ The perception implementation includes:
 - LiDAR-based obstacle and environmental assessment.
 
 Example detection evidence:
+<img width="935" height="1026" alt="image" src="https://github.com/user-attachments/assets/9e3c575f-87e5-469d-83a3-6f85ec483c02" />
+<img width="1919" height="475" alt="image" src="https://github.com/user-attachments/assets/a32bfce7-2ccf-4cad-b3b7-c7ffd72d0b31" />
+<img width="767" height="568" alt="image" src="https://github.com/user-attachments/assets/a931e078-e82d-45fa-80ed-55b5804cd7be" />
+
 
 `r1_results/detection_evidence/uav1_person_detection.jpg`
 
@@ -165,7 +174,9 @@ The Ground Control Station includes:
 Supply-delivery logic is included in:
 
 `r1_payload_delivery.py`
+<img width="1770" height="981" alt="image" src="https://github.com/user-attachments/assets/9eccc1cd-809b-4a95-96c1-dd8cc1969603" />
 
+<img width="799" height="850" alt="image" src="https://github.com/user-attachments/assets/7f9a0206-880c-4c83-9990-3abad4e408b4" />
 Complete end-to-end delivery acceptance remains to be demonstrated.
 
 ### R4 — Security and Access Control
@@ -177,6 +188,9 @@ Relevant test files:
 - `gcs/backend/r4_role_test.py`
 - `gcs/backend/r4_security_test.py`
 - `gcs/backend/r4_token_test.py`
+<img width="1917" height="1139" alt="image" src="https://github.com/user-attachments/assets/46b3f892-6fb3-40f5-9539-03e3168b121a" />
+<img width="1911" height="1086" alt="image" src="https://github.com/user-attachments/assets/a84db0fc-eec6-43fd-ae82-9c0f7be5c90c" />
+
 
 The backend test suite has previously completed with **29 passing tests**.
 
@@ -186,7 +200,9 @@ The frontend includes:
 
 - English
 - Telugu
-- Hindi
+  <img width="1919" height="997" alt="image" src="https://github.com/user-attachments/assets/ace66090-55d7-4676-b512-c41ad42ffba8" />
+- Hindi <img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/281d8f48-655d-4be7-a6a5-7e74ace2ead5" />
+
 
 Translation key parity has been checked, with 68 keys per language and no missing keys.
 

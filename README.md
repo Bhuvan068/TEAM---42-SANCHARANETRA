@@ -26,6 +26,7 @@ The project combines ROS 2, PX4, Gazebo, computer vision, LiDAR-based perception
 During floods, earthquakes, and other disasters, locating survivors and delivering emergency supplies can be difficult due to damaged infrastructure, unsafe terrain, and limited accessibility.
 
 SANCHARANETRA aims to support disaster-response teams through cooperative UAV search, automated victim detection, environmental assessment, and coordinated supply-delivery workflows.
+![Uploading image.png…]()
 
 ## Project Objectives
 

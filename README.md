@@ -141,6 +141,10 @@ Available evidence:
 Figure 3. Grid-based search-area coverage visualization.
 <img width="1286" height="1059" alt="image" src="https://github.com/user-attachments/assets/bc0a16ba-88bf-406a-886c-b8cdcfff8833" />
 <img width="1127" height="654" alt="image" src="https://github.com/user-attachments/assets/f797762a-cf6b-40be-9dff-d5f767101d2e" />
+<img width="1600" height="729" alt="WhatsApp Image 2026-12-20 at 1 12 34 PM (2)" src="https://github.com/user-attachments/assets/a9f50a22-496b-4cba-8e2d-514f1c7007b2" />
+<img width="1324" height="896" alt="WhatsApp Image 2026-12-20 at 1 12 34 PM (3)" src="https://github.com/user-attachments/assets/49efee0f-b46d-4d03-bf89-7059ed31dec3" />
+<img width="1600" height="496" alt="WhatsApp Image 2026-12-20 at 1 12 36 PM (2)" src="https://github.com/user-attachments/assets/6e7f7537-aa14-4722-8531-e1d80fa3fc31" />
+
 
 The Python grid/kinematic simulation and Gazebo kinematic mission are separate experiments. Their results should not be interpreted as proof of real-world flight performance or complete PX4 SITL validation.
 
@@ -205,6 +209,10 @@ The frontend includes:
   <img width="1919" height="997" alt="image" src="https://github.com/user-attachments/assets/ace66090-55d7-4676-b512-c41ad42ffba8" />
 - Hindi <img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/281d8f48-655d-4be7-a6a5-7e74ace2ead5" />
 
+<img width="1600" height="656" alt="WhatsApp Image 2026-12-20 at 1 12 36 PM (3)" src="https://github.com/user-attachments/assets/f5e9f7da-cb83-4607-b191-44b8115db3cd" />
+<img width="1324" height="896" alt="WhatsApp Image 2026-12-20 at 1 12 34 PM" src="https://github.com/user-attachments/assets/30ed82a8-a98b-46d7-894c-80466e1d6961" />
+<img width="1600" height="669" alt="WhatsApp Image 2026-12-20 at 1 12 34 PM (1)" src="https://github.com/user-attachments/assets/5c1c1189-12d6-4bd6-ba19-5d2cbbededcb" />
+<img width="1600" height="904" alt="WhatsApp Image 2026-12-20 at 1 12 36 PM" src="https://github.com/user-attachments/assets/43e9f129-61ab-48bc-bd8c-e3bbd0d53ab1" />
 
 Translation key parity has been checked, with 68 keys per language and no missing keys.
 

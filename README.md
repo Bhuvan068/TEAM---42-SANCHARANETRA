@@ -1,10 +1,7 @@
-# TEAM---42-SANCHARANETRA
+# TEAM-SANCHARANETRA
 Swarm Drones for Disaster Management
 # SANCHARANETRA — Swarm Drones for Disaster Management
 
-**Project Code:** HWA26-G5WB
-**Team:** 42
-**Hall:** 2.1
 
 ## Overview
 
@@ -238,9 +235,5 @@ SANCHARANETRA contains implementation, simulation, perception, GCS, and testing 
 
 Some system-level requirements remain subject to integration testing and acceptance validation.
 
-## Team
 
-**Team 42 — SANCHARANETRA**
-
-**Project:** Swarm Drones for Disaster Management
 

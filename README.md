@@ -244,6 +244,3 @@ Some system-level requirements remain subject to integration testing and accepta
 
 **Project:** Swarm Drones for Disaster Management
 
-## License
-
-No repository-wide open-source license has been declared yet. Individual third-party dependencies and assets may have separate licensing requirements.
